@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');const {valid}=require('../ChromeExtension/worker.js');assert(valid({type:'finalize',name:'test.zip',nonce:'a'.repeat(32)}));for(const m of [null,{type:'finalize',name:'../test.zip',nonce:'a'.repeat(32)},{type:'finalize',name:'test.zip',nonce:'g'.repeat(32)}])assert(!valid(m));console.log('EXTENSION_MESSAGE_TEST=PASS cases=4');

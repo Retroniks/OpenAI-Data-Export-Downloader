@@ -1,0 +1,21 @@
+*.zip
+*.partial
+*.parts/
+*.sha256
+*.log
+*_REPORT.txt
+.env*
+*cookie*
+*headers.tmp
+*profile*/
+__pycache__/
+.DS_Store
+
+# Local exports, checkpoints and configuration
+*.range-parts/
+*.range.partial
+*.assembling-*
+.openai-export-*
+settings.json
+Archive/
+Runs/

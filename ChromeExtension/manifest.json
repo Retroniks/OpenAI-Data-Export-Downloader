@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "OpenAI Data Export Downloader",
+  "version": "0.7.3",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2ISNf8nxDn/whbeIsFvVx9dp40swoEktLy1rtPdD73RcrE8Q5fIQD++42fL1klAX2hL8G0+1u+5VlJ6Dfzf1quaQHtDLPfSwYNBYXTjBZ6iw6GjQSAqbhHDgyQFf/z1cVZaHxilJWdaKOzqFQNr9NL2Oqjt663Sj8MZxCXLJizTQpUJBaJpglFsQTsiXs97hSe9KqLWImXqwW08gbkF7Gl7ijklUNbc3dX+DiW08Bg6Sq0+zNzyLxJmCmkafEVvmfewwPvZ8t7Ks6OfgwEpMulMQu93rdvOj2j8CeRZOf9Xq1A9bYxNLCAL86LJTWTi6NfxRsLr43mXoxRrclLXFqwIDAQAB",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_title": "OpenAI Data Export Downloader"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}

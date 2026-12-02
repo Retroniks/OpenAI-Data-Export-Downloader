@@ -1,0 +1,6 @@
+const fs=require('node:fs');const assert=require('node:assert/strict');const vm=require('node:vm');const {webcrypto}=require('node:crypto');
+const source=fs.readFileSync(require('node:path').join(__dirname,'../Source/normal_browser_probe.js'),'utf8');
+const probe=vm.runInNewContext(source+'\nprobeRanges',{URL,AbortController,setTimeout,clearTimeout,Uint8Array,Error,Array,Number,Math});
+const config={origin:'https://chatgpt.com',url:'https://chatgpt.com/backend-api/estuary/content',total:5,nonce:'test',samples:[{a:0,b:1},{a:3,b:4}]};
+function fake(status=206,bad=false,changed=false){let i=0;return async(url,opts)=>{const a=i++===0?0:3;const b=a+1;return {url,status,headers:new Headers({'content-range':`bytes ${bad?9:a}-${b}/5`,etag:changed&&a===3?'"other"':'"ok"'}),body:new Response(Uint8Array.from([a,b])).body};};}
+(async()=>{let r=await probe(config,fake(),webcrypto);assert.equal(r.status,'PASS');assert.equal(r.samples.length,2);await assert.rejects(probe(config,fake(404),webcrypto),/HTTP_404/);await assert.rejects(probe(config,fake(206,true),webcrypto),/CONTENT_RANGE/);await assert.rejects(probe(config,fake(206,false,true),webcrypto),/IDENTITY_CHANGED/);console.log('JS_PROBE_TEST=PASS cases=4');})().catch(e=>{console.error(e);process.exitCode=1;});

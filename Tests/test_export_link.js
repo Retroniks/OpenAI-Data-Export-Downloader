@@ -1,0 +1,8 @@
+const assert=require('node:assert/strict');const {resolve}=require('../ChromeExtension/link.js');
+const direct='https://chatgpt.com/backend-api/estuary/content?id=test.zip&sig=example';const redirect='https://chatgpt.com/backend-api/export/download?token=example';
+function response({status=206,url=direct,body=[1],range='bytes 0-0/1234',tag='"tag"',encoding=null}={}){return {status,url,headers:new Headers({'content-range':range,etag:tag,...(encoding?{'content-encoding':encoding}:{})}),body:new ReadableStream({start(c){c.enqueue(Uint8Array.from(body));c.close();}})};}
+(async()=>{let calls=0;assert.deepEqual(await resolve(direct,()=>{throw Error('unexpected fetch')}),{url:direct,name:'test.zip'});
+assert.deepEqual(await resolve(redirect,async(u,opts)=>{calls++;assert.equal(u,redirect);assert.equal(opts.mode,'same-origin');assert.equal(opts.credentials,'same-origin');assert.equal(opts.headers.Range,'bytes=0-0');return response();}),{url:direct,name:'test.zip'});assert.equal(calls,1);
+for(const link of ['https://evil.example/export','https://chatgpt.com/logout','https://chatgpt.com/backend-api/estuary/content?id=test.zip','https://user@chatgpt.com/export','https://chatgpt.com/export#x'])await assert.rejects(resolve(link,()=>{throw Error('unexpected fetch')}),/UNSUPPORTED|INVALID/);
+for(const data of [{status:200},{status:404},{url:'https://evil.example/export'},{url:'https://chatgpt.com/auth/login'},{range:'bytes 0-1/1234'},{tag:'W/"weak"'},{body:[]},{body:[1,2]},{encoding:'gzip'}])await assert.rejects(resolve(redirect,async()=>response(data)));
+console.log('EXPORT_LINK_FIXTURES=PASS cases=16');})().catch(e=>{console.error(e);process.exitCode=1;});
