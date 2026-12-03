@@ -53,3 +53,7 @@ Der Vorgänger hat einen **10,35-GB-Export** erfolgreich übertragen und alle 42
 - [Freigabe](Documentation/RELEASE_CANDIDATE.md) · [Roadmap](ROADMAP.md) · [Änderungen](CHANGELOG.md)
 
 Das Tool lädt bereits angeforderte Exporte herunter. Es erzeugt keine Exporte, stellt keine gelöschten Chats wieder her und garantiert nicht, dass OpenAI alle Kontoinhalte in den Export aufgenommen hat.
+
+## Lizenz
+
+Veröffentlicht unter der [MIT-Lizenz](LICENSE). Copyright (c) 2026 Retroniks. Eigenständiges Projekt, kein offizielles OpenAI-Produkt.

@@ -27,3 +27,7 @@ See [installation and usage](Documentation/CHROME_INTEGRATION.md) and [German in
 Am 3. Dezember 2026 hat Version 0.7.3 einen echten 10,35-GB-Export mit Chrome-Erweiterung und lokalem Helfer vollständig übertragen. Nach kontrolliertem Schließen des Tabs wurden 75 bereits geladene 8-MiB-Blöcke wiederverwendet. Alle 42.644 ZIP-Einträge bestanden die CRC-Prüfung; die unabhängig berechneten SHA-256-Prüfsummen des neuen Archivs und des Referenzarchivs waren identisch. Getestet wurde derselbe gültige direkte Exportlink, kein neu erzeugter Export.
 
 Die technische Live-Abnahme ist bestanden. Getestet wurde eine vorhandene Installation unter macOS. Weitere Plattformen, andere E-Mail-Linkvarianten und eine unabhängige Sicherheitsprüfung bleiben offen.
+
+## License / Lizenz
+
+[MIT License](LICENSE) — free and open source. / Freie Open-Source-Software unter MIT-Lizenz.

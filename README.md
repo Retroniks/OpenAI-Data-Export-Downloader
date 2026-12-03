@@ -53,3 +53,7 @@ A predecessor successfully downloaded a **10.35 GB export**, with all 42,644 ZIP
 - [Release acceptance](Documentation/RELEASE_CANDIDATE.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
 
 This tool works on an export you have already requested from ChatGPT. It does not create exports, recover deleted conversations or guarantee that the server generated a complete account history.
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Retroniks. This is an independent project, not an official OpenAI product.

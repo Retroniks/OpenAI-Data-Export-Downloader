@@ -20,4 +20,4 @@ The block-reuse count was observed in the live UI. The CRC and SHA-256 results w
 
 ## Remaining coverage / Weitere Prüfungen
 
-A newly generated export, additional email-link variants, a second-Mac installation and independent security review remain separate follow-up items. Public distribution and licensing require separate approval. See [release notes](../RELEASE_NOTES.md).
+A newly generated export, additional email-link variants, a second-Mac installation and independent security review remain separate follow-up items. MIT licensing is approved; public distribution is a separate release operation. / MIT-Lizenzierung ist freigegeben; Veröffentlichung erfolgt separat. See [release notes](../RELEASE_NOTES.md).

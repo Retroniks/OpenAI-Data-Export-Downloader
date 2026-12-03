@@ -2,6 +2,8 @@
 
 ## 0.7.3 — 2026-12-03
 
+- MIT license (Retroniks); license and release documentation only, runtime unchanged.
+
 - Live-tested full 10.35 GB export, controlled interruption, reuse of 75 blocks, 42,644 CRC checks and matching independent archive SHA-256.
 
 - Configurable destination outside Git; new installations use `~/Downloads/OpenAI-Exports`.

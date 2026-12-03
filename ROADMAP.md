@@ -13,7 +13,8 @@
 - Repeat live acceptance with a newly generated export as additional compatibility coverage.
 - Verify fresh email-link variants and extend support only where safe and demonstrable.
 - Clean installation on a second Mac; verify upgrade and recovery paths.
-- Review public repository history, distribution/license and independent security considerations before stable publication.
+- MIT license and isolated public release history prepared. / MIT-Lizenz und getrennte Veröffentlichungshistorie vorbereitet.
+- Publish the reviewed source release; independent security review remains open.
 
 ## Later / Später
 
