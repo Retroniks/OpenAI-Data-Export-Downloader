@@ -1,6 +1,8 @@
 # Changelog / Änderungen
 
-## 0.7.3 — release candidate
+## 0.7.3 — 2026-12-03
+
+- Live-tested full 10.35 GB export, controlled interruption, reuse of 75 blocks, 42,644 CRC checks and matching independent archive SHA-256.
 
 - Configurable destination outside Git; new installations use `~/Downloads/OpenAI-Exports`.
 - Destination hard-link capability checked before transfer.

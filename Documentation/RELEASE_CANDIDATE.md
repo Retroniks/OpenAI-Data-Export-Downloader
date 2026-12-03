@@ -1,15 +1,23 @@
 # Release acceptance / Freigabe
 
-Current candidate: **0.7.3**. The project is not yet fully live accepted. Earlier evidence is summarized in [BASELINE.md](BASELINE.md).
+Version **0.7.3** — technical live acceptance passed on 3 December 2026.
 
-## Outstanding live acceptance
+On 3 December 2026, version 0.7.3 completed a real 10.35 GB export using the Chrome extension and native helper. After a controlled tab closure, 75 previously downloaded 8 MiB blocks were reused. All 42,644 ZIP entries passed CRC checks; independent SHA-256 calculations of both the new archive and the earlier reference archive matched. The test used the same valid direct export link, not a newly generated export.
 
-1. Request a fresh personal ChatGPT export; use its current link in the installed extension.
-2. Select the configured directory and begin downloading. Record whether the actual email route works or a direct URL is needed.
-3. Interrupt transfer after several blocks are saved, then resume using the same export and directory. Confirm reuse of saved blocks. Do not interrupt local finalization.
-4. Check the report for `ZIP_CRC_TEST=PASS`, `SHA256_TEST=PASS`, `RESULT=PASS`, `EXIT=0`. Verify the ZIP and sidecar, and repeat the local checksum check.
-5. Confirm the preflight on the configured destination, actual Chrome install/update, and absence of unexpected residual files.
+Am 3. Dezember 2026 hat Version 0.7.3 einen echten 10,35-GB-Export mit Chrome-Erweiterung und lokalem Helfer vollständig übertragen. Nach kontrolliertem Schließen des Tabs wurden 75 bereits geladene 8-MiB-Blöcke wiederverwendet. Alle 42.644 ZIP-Einträge bestanden die CRC-Prüfung; die unabhängig berechneten SHA-256-Prüfsummen des neuen Archivs und des Referenzarchivs waren identisch. Getestet wurde derselbe gültige direkte Exportlink, kein neu erzeugter Export.
 
-DE: Neuen echten Export mit der aktuellen Erweiterung herunterladen, kontrolliert unterbrechen, fortsetzen und ZIP sowie Prüfsumme abnehmen. Die vorherigen Offline- und Live-Stichprobentests ersetzen diesen Test nicht.
+## Evidence / Nachweise
 
-Public source packaging and visibility are separate from product acceptance. Do not label this version as a stable release before the live gate passes.
+| Check | Result |
+| --- | --- |
+| Full transfer through the installed extension | PASS |
+| Controlled interruption and resume | PASS |
+| ZIP CRC (42,644 entries) | PASS |
+| Independent SHA-256 comparison | PASS |
+| 14 offline regression suites | PASS |
+
+The block-reuse count was observed in the live UI. The CRC and SHA-256 results were recorded in the native finalization and independent acceptance reports. Personal archive names, checksums and raw reports are intentionally excluded.
+
+## Remaining coverage / Weitere Prüfungen
+
+A newly generated export, additional email-link variants, a second-Mac installation and independent security review remain separate follow-up items. Public distribution and licensing require separate approval. See [release notes](../RELEASE_NOTES.md).

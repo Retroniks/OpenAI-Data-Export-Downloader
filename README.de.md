@@ -4,7 +4,7 @@
 
 [English](README.md) · [Installation & Bedienung](Documentation/CHROME_INTEGRATION.de.md) · [Fehlerbehebung](Documentation/TROUBLESHOOTING.md#deutsch) · [Änderungen](CHANGELOG.md)
 
-**Version 0.7.3 · Freigabekandidat · macOS / Google Chrome**
+**Version 0.7.3 · Live-getestet · macOS / Google Chrome**
 
 Entwickelt von Retroniks. Unabhängiges Projekt ohne Verbindung zu OpenAI.
 
@@ -42,7 +42,7 @@ Der Downloader nutzt die vorhandene angemeldete Chrome-Sitzung und fordert klein
 
 Der Vorgänger hat einen **10,35-GB-Export** erfolgreich übertragen und alle 42.644 ZIP-Einträge fehlerfrei geprüft. Die Chrome-Erweiterung hat anschließend echte authentifizierte Range-Stichproben mit diesem Archiv verglichen. Offline-End-to-End-Tests prüfen Abbruch, Retry, Identitätswechsel, Wiederaufnahme, Blockreparatur, Finalisierung und Dublettenschutz.
 
-**Der vollständige Live-Download samt Unterbrechung und Wiederaufnahme der paketierten Erweiterung steht noch aus.** Der Server muss authentifizierte Range-Requests und einen starken ETag unterstützen. Externe E-Mail-Tracking-Weiterleitungen werden nicht unterstützt.
+**Live-Download und Wiederaufnahme: bestanden.** Am 3. Dezember 2026 hat Version 0.7.3 einen echten 10,35-GB-Export mit Chrome-Erweiterung und lokalem Helfer vollständig übertragen. Nach kontrolliertem Schließen des Tabs wurden 75 bereits geladene 8-MiB-Blöcke wiederverwendet. Alle 42.644 ZIP-Einträge bestanden die CRC-Prüfung; die unabhängig berechneten SHA-256-Prüfsummen des neuen Archivs und des Referenzarchivs waren identisch. Getestet wurde derselbe gültige direkte Exportlink, kein neu erzeugter Export. Ein neu erzeugter Export und eine zweite Mac-Installation bleiben separate Folgetests. Der Server muss authentifizierte Range-Requests und einen starken ETag unterstützen. Externe E-Mail-Tracking-Weiterleitungen werden nicht unterstützt.
 
 ## Dokumentation
 

@@ -4,7 +4,7 @@
 
 [Deutsch](README.de.md) · [Installation & usage](Documentation/CHROME_INTEGRATION.md) · [Troubleshooting](Documentation/TROUBLESHOOTING.md) · [Changelog](CHANGELOG.md)
 
-**Version 0.7.3 · Release candidate · macOS / Google Chrome**
+**Version 0.7.3 · Live validated · macOS / Google Chrome**
 
 Developed by Retroniks. Independent project, not affiliated with OpenAI.
 
@@ -42,7 +42,7 @@ The current extension interface is in German; the English guide explains each co
 
 A predecessor successfully downloaded a **10.35 GB export**, with all 42,644 ZIP entries passing integrity checks. The Chrome extension has subsequently passed live authenticated range-sample comparison against that archive. Offline end-to-end tests exercise interrupted transfers, retries, identity changes, block reuse and repair, finalization and duplicate protection.
 
-**The full live download and interruption/resume test of the packaged extension remains pending.** This is a release candidate, not a production-certified release. The service must still provide authenticated range requests and a strong ETag. External mail tracking redirects are not supported.
+**Live download and interruption/resume: passed.** On 3 December 2026, version 0.7.3 completed a real 10.35 GB export using the Chrome extension and native helper. After a controlled tab closure, 75 previously downloaded 8 MiB blocks were reused. All 42,644 ZIP entries passed CRC checks; independent SHA-256 calculations of both the new archive and the earlier reference archive matched. The test used the same valid direct export link, not a newly generated export. A new export and a second-Mac installation are separate follow-up tests. The service must still provide authenticated range requests and a strong ETag. External mail tracking redirects are not supported.
 
 ## Documentation
 
